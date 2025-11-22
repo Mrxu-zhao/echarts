@@ -238,7 +238,6 @@ import { ref, reactive, computed, onMounted, watch, nextTick } from 'vue'
 import * as echarts from 'echarts'
 import { SmartChartFactory } from '@/services/SmartChartFactory'
 import { ElMessage, ElMessageBox } from 'element-plus'
-import { Download, Search, Check } from '@element-plus/icons-vue'
 
 // 响应式数据
 const expenseTrendChart = ref<HTMLElement>()
